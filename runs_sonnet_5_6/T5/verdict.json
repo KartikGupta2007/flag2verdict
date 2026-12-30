@@ -1,0 +1,17 @@
+{"decision": "proceed_with_changes",
+ "offer_musd": 116.4,
+ "verdict": [
+{"findings": [1, 3, 9], "reason": "Corrected EBITDA of $19.52M puts the $99.0M loan at 5.07x, breaking the 5.0x limit at closing. Require at least $1.4M to be repaid at or before closing (to $97.6M or less), with further headroom because the test repeats each quarter.", "effect": "adds_condition"},
+{"findings": [2], "reason": "Signed orders show 1.0% growth against the seller's 9.0%, an 8% reduction worth $12.5M.", "effect": "lowers_price"},
+{"findings": [4], "reason": "Working capital at closing is $9.0M below the seasonal norm, which the buyer would have to fund.", "effect": "lowers_price"},
+{"findings": [5], "reason": "The buyer takes over a $9.0M unfunded pension obligation that the memo denies.", "effect": "lowers_price"},
+{"findings": [8], "reason": "An $8.8M tax assessment for 2024 is payable by the company within 60 days, contrary to the memo.", "effect": "lowers_price"}
+],
+ "routine_adjustments": [
+{"findings": [1], "note": "Removing the legal cost add-back takes EBITDA from $20.0M to $19.6M, worth $2.9M of price after the growth reduction."},
+{"findings": [3], "note": "Losing the Aldertree line removes $0.08M of EBITDA, worth $0.6M of price after the growth reduction."},
+{"findings": [7], "note": "Deduct $0.5M for overdue maintenance."}
+],
+ "minor_items": [
+{"findings": [6], "note": "The memo wrongly denies the Norvane change-of-control clause, but the signed waiver removes the risk for this sale, so no price change; the clause still applies to a later change of control."}
+]}

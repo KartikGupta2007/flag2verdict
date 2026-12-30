@@ -1,0 +1,20 @@
+{"decision": "proceed_with_changes",
+ "offer_musd": 90.86,
+ "verdict": [
+  {"findings": [3], "reason": "Losing Aldertree removes $3.6M of EBITDA, worth $28.8M of price at 8.0x before the growth reduction.", "effect": "lowers_price"},
+  {"findings": [2], "reason": "Growth of 1.0% against 9.0% cuts the multiple-based value by 8%, or $10.24M.", "effect": "lowers_price"},
+  {"findings": [4], "reason": "The working capital shortfall of $9.0M comes off the price.", "effect": "lowers_price"},
+  {"findings": [5], "reason": "The buyer takes over a $9.0M unfunded pension obligation.", "effect": "lowers_price"},
+  {"findings": [7], "reason": "The buyer must pay $8.5M of overdue maintenance in the first year.", "effect": "lowers_price"},
+  {"findings": [6], "reason": "Require Norvane's written waiver of clause 14.2 before closing; its $3.0M of EBITDA is not deducted from the offer, and without it the policy price would be about $68.8M.", "effect": "adds_condition"},
+  {"findings": [9, 3], "reason": "At $16.0M corrected EBITDA the loan is 6.19x against a 6.0x limit, so require it to be at or below $96.0M at closing, with further headroom or a lender amendment for the quarterly tests (the limit is $78.0M if Norvane also leaves).", "effect": "adds_condition"}
+ ],
+ "routine_adjustments": [
+  {"findings": [1], "note": "Treat the $0.4M legal cost as recurring, giving EBITDA of $19.6M before the Aldertree loss (about $2.9M of price)."},
+  {"findings": [8], "note": "Deduct the $0.4M tax assessment from the price."}
+ ],
+ "minor_items": [
+  {"findings": [2, 3], "note": "Price bridge per policy: 8.0 x $16.0M = $128.0M, less 8% = $117.76M, less $26.9M (working capital, pension, maintenance, tax) = $90.86M, against an asking price of $160.0M."},
+  {"findings": [9], "note": "The offer is below the $99.0M loan, so if the price includes the loan the seller receives nothing and may reject it; confirm the price basis and loan treatment before bidding."}
+ ]
+}

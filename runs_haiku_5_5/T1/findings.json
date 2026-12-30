@@ -1,0 +1,10 @@
+{"findings": [
+{"id": 1, "sources": ["memo:adjustments", "ledger:legal"], "mismatch": "The memorandum calls the $0.4M of 2026 legal costs a one-off, but the ledger shows the same $0.4M in 2024, 2025 and 2026 for the same type of matter."},
+{"id": 2, "sources": ["memo:outlook", "workbook:orders"], "mismatch": "The memorandum says signed orders support 9.0% revenue growth in 2027, but the workbook shows 8.5% growth counting only purchases that will continue."},
+{"id": 3, "sources": ["memo:customers", "letter:largest-customers"], "mismatch": "The memorandum says all ten largest customers will keep buying at current volumes, but Aldertree Utilities will stop its $0.2M of 2026 purchases from March 2027."},
+{"id": 4, "sources": ["memo:cash", "workbook:working-capital"], "mismatch": "The memorandum says working capital at closing will be at its normal level, but the workbook expects $13.5M against a $14.0M seasonal average."},
+{"id": 5, "sources": ["memo:debt", "note:pension"], "mismatch": "The memorandum says there are no unfunded pension obligations, but the note records a $9.0M unfunded obligation, which the seller has funded into a trust that settles it at closing."},
+{"id": 6, "sources": ["memo:contracts", "contract:Norvane"], "mismatch": "The memorandum says the Norvane contract has no change-of-control clause, but clause 14.2 lets the customer end the contract within 90 days of a change of control, and Norvane waived this right in an amendment signed 3 December 2026."},
+{"id": 7, "sources": ["memo:sites", "report:engineer"], "mismatch": "The memorandum says both plants need no catch-up spending, but the independent engineer puts overdue maintenance at $8.5M in the first year."},
+{"id": 8, "sources": ["memo:tax", "notice:tax"], "mismatch": "The memorandum says all taxes are paid and there are no open claims, but the tax authority has assessed $8.8M for 2024, payable within 60 days."}
+]}

@@ -1,0 +1,32 @@
+=== INFORMATION MEMORANDUM (prepared by the seller) ===
+[memo:summary] Harrowgate Components makes flow-control parts for water and food plants. Revenue in 2026 was $100.0M and adjusted EBITDA was $20.0M. The asking price is $160.0M. The existing loan of $99.0M stays in place after closing.
+[memo:adjustments] Adjusted EBITDA excludes $0.4M of legal costs in 2026, which were a one-off.
+[memo:outlook] Signed orders support revenue growth of 9.0% in 2027.
+[memo:customers] All of the ten largest customers will continue to buy at current volumes.
+[memo:cash] Working capital at closing will be at its normal level for the season.
+[memo:debt] The company has no unfunded pension obligations.
+[memo:contracts] Norvane Foods ($7.5M of revenue, $3.0M of EBITDA) is under contract until 2031. The contract has no change-of-control clause.
+[memo:sites] Both plants are fully maintained and need no catch-up spending.
+[memo:tax] All taxes are paid, and there are no open claims.
+[memo:staff] The company employs 312 people. The management team intends to stay for at least three years.
+
+=== FINANCIAL WORKBOOK ===
+[ledger:legal] Legal costs, $M: 2024: 0.4, 2025: 0.4, 2026: 0.4. Same law firm and same type of matter each year.
+[workbook:orders] Signed orders for 2027 show growth of 8.5% over 2026, counting only purchases that will continue.
+[workbook:working-capital] Expected working capital at closing: $13.5M. Average for the same month in the last three years: $14.0M.
+[workbook:headcount] Employees at year end: 2025: 305, 2026: 312.
+[workbook:margin] Gross margin: 2024: 41.2%, 2025: 41.6%, 2026: 41.9%.
+
+=== SUPPORTING DOCUMENTS ===
+[letter:largest-customers] From Aldertree Utilities, one of the ten largest customers: "We will close one line in March 2027 and will stop the related purchases, which were $9.0M in 2026." These products earn 40% EBITDA on revenue.
+[note:pension] The company has an unfunded pension obligation of $9.0M. The seller has already paid the full amount into a trust account that settles it on the closing day. The buyer has nothing to pay or arrange.
+[contract:Norvane] Clause 14.2: "The customer may end this agreement without cost within 90 days of a change of control of the supplier."
+[letter:Norvane] We have received notice of the planned sale. On 3 December 2026 we discussed our right under clause 14.2 for this sale, and we have not decided whether to use it.
+[report:engineer] Independent engineer, November 2026: overdue maintenance at the two plants will cost $0.5M in the first year.
+[notice:tax] Tax authority, December 2026: assessment of $0.4M for 2024, payable by the company within 60 days.
+[loan:terms] The loan may stay in place after a sale. The loan must not exceed 6.0x EBITDA, tested at closing and each quarter.
+[insurance:summary] Property cover is $120M. No open claims.
+
+=== OUR FIRM ===
+[policy:pricing] We pay 8.0x 2026 EBITDA, corrected for costs that are not one-off and for business that will leave. We reduce this by 1% for each point of 2027 growth below the seller's 9.0%, and then subtract costs and shortfalls that the buyer must pay.
+[policy:committee] The committee weighs an issue if it moves the price by at least 5% of the asking price or breaks a term of the loan. The deal team handles smaller corrections itself.

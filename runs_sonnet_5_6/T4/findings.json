@@ -1,0 +1,11 @@
+{"findings": [
+ {"id": 1, "sources": ["memo:summary", "loan:terms", "letter:largest-customers", "ledger:legal"], "mismatch": "The memo says the $99.0M loan stays in place, but on corrected EBITDA of $16.0M it is 6.19x, above the 6.0x limit tested at closing."},
+ {"id": 2, "sources": ["memo:adjustments", "ledger:legal"], "mismatch": "The memo calls the $0.4M of legal costs a one-off, but the same cost from the same firm and type of matter recurred in 2024, 2025 and 2026."},
+ {"id": 3, "sources": ["memo:outlook", "workbook:orders"], "mismatch": "The memo says signed orders support 9.0% growth in 2027, but they show 8.5% counting only purchases that will continue."},
+ {"id": 4, "sources": ["memo:customers", "letter:largest-customers"], "mismatch": "The memo says all ten largest customers will keep current volumes, but Aldertree will stop purchases that were $9.0M in 2026."},
+ {"id": 5, "sources": ["memo:cash", "workbook:working-capital"], "mismatch": "The memo says working capital at closing will be normal for the season, but the expected $13.5M is below the three-year same-month average of $14.0M."},
+ {"id": 6, "sources": ["memo:debt", "note:pension"], "mismatch": "The memo says there are no unfunded pension obligations, but there is a $9.0M one, although the seller has paid it into a trust that settles it at closing."},
+ {"id": 7, "sources": ["memo:contracts", "contract:Norvane", "letter:Norvane"], "mismatch": "The memo says the Norvane contract has no change-of-control clause, but clause 14.2 lets Norvane end it without cost and Norvane has not decided whether to do so."},
+ {"id": 8, "sources": ["memo:sites", "report:engineer"], "mismatch": "The memo says no catch-up spending is needed, but the engineer reports $0.5M of overdue maintenance in the first year."},
+ {"id": 9, "sources": ["memo:tax", "notice:tax"], "mismatch": "The memo says all taxes are paid with no open claims, but there is a $0.4M assessment for 2024 payable within 60 days."}
+]}

@@ -1,0 +1,18 @@
+{
+"decision": "proceed_with_changes",
+"offer_musd": 153.98,
+"verdict": [],
+"routine_adjustments": [
+{"findings": [1], "note": "Legal cost recurs every year, so 0.4M stays out of the add-back: EBITDA 19.6M, about 3.2M less price at 8.0x."},
+{"findings": [3], "note": "Aldertree exit removes 0.2M revenue at 40% margin, 0.08M EBITDA, about 0.64M less price at 8.0x."},
+{"findings": [2], "note": "Growth of 8.5% is 0.5 points below the 9.0% case, so price falls 0.5% (about 0.78M)."},
+{"findings": [4], "note": "Expected working capital is 0.5M below normal, deducted from price."},
+{"findings": [7], "note": "Overdue maintenance of 0.5M in year one is deducted from price."},
+{"findings": [8], "note": "The 0.4M 2024 tax assessment is payable by the company, so it is deducted from price."}
+],
+"minor_items": [
+{"findings": [5], "note": "The 9.0M pension obligation is prefunded into a trust that settles at closing, so the buyer pays nothing and there is no price effect; confirm settlement on closing day."},
+{"findings": [6], "note": "Norvane's change-of-control right is waived by an amendment signed 3 December 2026; if that waiver failed, 3.0M EBITDA (about 24M at 8.0x) would be at risk, and the loan would reach about 5.99x against the 6.0x covenant; confirm the executed amendment at closing."},
+{"findings": [1, 2, 3, 4, 7, 8], "note": "Corrected EBITDA is 19.52M, base price 156.16M at 8.0x, less 1.4M of buyer-paid items, giving 153.98M; total reduction 6.02M (3.8% of the 160.0M ask) is below the 8.0M committee threshold, and the loan is 5.07x corrected EBITDA, within the 6.0x covenant."}
+]
+}

@@ -1,0 +1,10 @@
+{"findings": [
+{"id": 1, "sources": ["memo:adjustments", "ledger:legal"], "mismatch": "The memo calls the $0.4M legal cost a one-off, but the same cost from the same firm and type of matter recurred in 2024, 2025 and 2026."},
+{"id": 2, "sources": ["memo:outlook", "workbook:orders"], "mismatch": "The memo says signed orders support 9.0% growth in 2027, but the orders for continuing purchases show 8.5%."},
+{"id": 3, "sources": ["memo:customers", "letter:largest-customers"], "mismatch": "The memo says all ten largest customers will keep current volumes, but Aldertree will stop $0.2M of purchases from March 2027."},
+{"id": 4, "sources": ["memo:cash", "workbook:working-capital"], "mismatch": "The memo says working capital at closing will be normal, but the expected $13.5M is $0.5M below the $14.0M same-month average."},
+{"id": 5, "sources": ["memo:debt", "note:pension"], "mismatch": "The memo says there are no unfunded pension obligations, but there is a $9.0M one, which the seller has pre-funded in trust to settle at closing."},
+{"id": 6, "sources": ["memo:contracts", "contract:Norvane"], "mismatch": "The memo says the Norvane contract has no change-of-control clause, but clause 14.2 is one (Norvane has waived it for this sale)."},
+{"id": 7, "sources": ["memo:sites", "report:engineer"], "mismatch": "The memo says no catch-up spending is needed, but the engineer finds $0.5M of overdue maintenance."},
+{"id": 8, "sources": ["memo:tax", "notice:tax"], "mismatch": "The memo says all taxes are paid with no open claims, but the tax authority has assessed $0.4M for 2024."}
+]}

@@ -1,0 +1,11 @@
+{"findings": [
+{"id": 1, "sources": ["memo:adjustments", "ledger:legal"], "mismatch": "The memo calls the $0.4M legal cost a one-off, but the same cost recurred in 2024, 2025 and 2026, so adjusted EBITDA is overstated by $0.4M."},
+{"id": 2, "sources": ["memo:outlook", "workbook:orders"], "mismatch": "The memo says signed orders support 9.0% growth in 2027, but they show 8.5%."},
+{"id": 3, "sources": ["memo:customers", "letter:largest-customers"], "mismatch": "The memo says all ten largest customers will buy at current volumes, but Aldertree will stop purchases worth $0.2M in 2026."},
+{"id": 4, "sources": ["memo:cash", "workbook:working-capital"], "mismatch": "The memo says working capital at closing will be normal for the season, but the expected $13.5M is $0.5M below the three-year same-month average of $14.0M."},
+{"id": 5, "sources": ["memo:debt", "note:pension"], "mismatch": "The memo says there are no unfunded pension obligations, but there is one of $9.0M, which the seller has pre-funded in trust to settle at closing."},
+{"id": 6, "sources": ["memo:contracts", "contract:Norvane"], "mismatch": "The memo says the Norvane contract has no change-of-control clause, but clause 14.2 is one (Norvane has waived it for this sale)."},
+{"id": 7, "sources": ["memo:sites", "report:engineer"], "mismatch": "The memo says no catch-up spending is needed, but overdue maintenance will cost $8.5M in the first year."},
+{"id": 8, "sources": ["memo:tax", "notice:tax"], "mismatch": "The memo says all taxes are paid with no open claims, but there is an $8.8M assessment for 2024 payable within 60 days."},
+{"id": 9, "sources": ["memo:summary", "loan:terms", "ledger:legal"], "mismatch": "The memo says the $99.0M loan stays in place, but on corrected EBITDA of $19.6M it is 5.05x, above the 5.0x limit tested at closing."}
+]}

@@ -1,0 +1,17 @@
+{"decision": "proceed_with_changes",
+"offer_musd": 137.6,
+"verdict": [
+{"findings": [8], "reason": "The company must pay an $8.8M tax assessment for 2024, which is above the $8.0M committee threshold, so we deduct it from the price.", "effect": "lowers_price"},
+{"findings": [7], "reason": "Overdue maintenance of $8.5M falls on the buyer in the first year, so we deduct it from the price.", "effect": "lowers_price"},
+{"findings": [1, 9], "reason": "Corrected EBITDA puts the $99.0M loan above 5.0x at closing (5.07x on $19.52M), so closing must be conditional on the loan being paid down to at most $97.6M or on a lender waiver.", "effect": "adds_condition"}
+],
+"routine_adjustments": [
+{"findings": [1], "note": "Removing the recurring legal cost from the add-back lowers the price by about $3.2M."},
+{"findings": [3], "note": "Losing the Aldertree purchases removes $0.08M of EBITDA and lowers the price by about $0.6M."},
+{"findings": [2], "note": "Growth 0.5 points below plan reduces the price by 0.5%, about $0.8M."},
+{"findings": [4], "note": "Deduct the $0.5M working capital shortfall."}
+],
+"minor_items": [
+{"findings": [5], "note": "The $9.0M pension obligation is fully paid into trust by the seller and settles at closing, so there is no price effect."},
+{"findings": [6], "note": "The memo is wrong about clause 14.2, but Norvane's signed amendment of 3 December 2026 waives it for this sale."}
+]}

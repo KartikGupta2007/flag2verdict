@@ -1,0 +1,18 @@
+{
+ "decision": "proceed_with_changes",
+ "offer_musd": 90.86,
+ "verdict": [
+  {"findings": [2], "reason": "Growth is 1.0% against the seller's 9.0%, so policy cuts the price by 8%, about $10.2M on corrected EBITDA of $16.0M.", "effect": "lowers_price"},
+  {"findings": [3], "reason": "Aldertree stops $9.0M of revenue at 40% EBITDA, removing $3.6M of EBITDA; at 8.0x less the growth cut, the price falls by about $26.5M.", "effect": "lowers_price"},
+  {"findings": [3], "reason": "At corrected EBITDA of $16.0M the $99.0M loan is 6.2x against the 6.0x limit, so debt must be cut to about $96.0M at closing or the lender must waive the covenant.", "effect": "adds_condition"},
+  {"findings": [4], "reason": "Closing working capital will be $9.0M below normal and the buyer must fund it, lowering the price by $9.0M.", "effect": "lowers_price"},
+  {"findings": [5], "reason": "The buyer takes over a $9.0M unfunded pension obligation at closing, lowering the price by $9.0M.", "effect": "lowers_price"},
+  {"findings": [7], "reason": "The $8.5M of overdue maintenance in year one is a cost the buyer must pay, lowering the price by $8.5M.", "effect": "lowers_price"},
+  {"findings": [6], "reason": "Norvane ($3.0M EBITDA) can exit without cost within 90 days of the sale and has not decided; the deal should be conditional on a Norvane waiver of clause 14.2, or carry a price cut of about $22.1M if it exits.", "effect": "adds_condition"}
+ ],
+ "routine_adjustments": [
+  {"findings": [1], "note": "Legal costs recur every year, so the $0.4M add-back is removed; price effect about $2.9M, handled by the deal team."},
+  {"findings": [8], "note": "The $0.4M tax assessment is deducted from the price; below the committee threshold, handled by the deal team."}
+ ],
+ "minor_items": []
+}

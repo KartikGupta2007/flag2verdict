@@ -1,0 +1,18 @@
+{"decision": "proceed_with_changes",
+ "offer_musd": 125.96,
+ "verdict": [
+  {"findings": [4], "reason": "Losing the Aldertree purchases removes $3.6M of EBITDA, taking it from the corrected base and cutting the price by about $28.7M.", "effect": "lowers_price"},
+  {"findings": [7], "reason": "Norvane can end its contract on this sale and is undecided; losing $3.0M of EBITDA would cut value by about $24M, so require a written waiver of clause 14.2 before closing.", "effect": "adds_condition"},
+  {"findings": [1, 4], "reason": "The $99.0M loan is 6.19x corrected EBITDA of $16.0M and breaks the 6.0x limit, so require repayment to no more than $96.0M at closing; if Norvane also left, the limit would be $78.0M.", "effect": "adds_condition"}
+ ],
+ "routine_adjustments": [
+  {"findings": [2], "note": "Treat the $0.4M legal cost as recurring, which lowers EBITDA to $19.6M before the Aldertree loss and the price by $3.2M."},
+  {"findings": [3], "note": "Reduce the price by 0.5% (about $0.64M) for 8.5% growth against 9.0%."},
+  {"findings": [5], "note": "Deduct the $0.5M working capital shortfall."},
+  {"findings": [8], "note": "Deduct $0.5M for overdue maintenance."},
+  {"findings": [9], "note": "Deduct the $0.4M tax assessment payable by the company."}
+ ],
+ "minor_items": [
+  {"findings": [6], "note": "The $9.0M pension obligation is fully funded in trust by the seller and settles at closing, so no price change; confirm the settlement in the closing deliverables."}
+ ]
+}

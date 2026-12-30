@@ -1,0 +1,19 @@
+{
+"decision": "proceed_with_changes",
+"offer_musd": 137.6,
+"verdict": [
+{"findings": [7], "reason": "The independent engineer puts overdue plant maintenance at $8.5M in year one, 5.3% of the asking price. The buyer must pay this, so it is deducted from the price.", "effect": "lowers_price"},
+{"findings": [8], "reason": "The tax authority has assessed $8.8M for 2024, payable by the company within 60 days, which is 5.5% of the asking price. The buyer must pay this, so it is deducted from the price.", "effect": "lowers_price"},
+{"findings": [1], "reason": "The legal costs recur every year, so the $0.4M add-back is not one-off and EBITDA is $19.6M. On that figure the $99.0M loan is 5.05x, above the 5.0x limit (5.07x after the Aldertree correction). The loan can stay only if about $1.4M is paid down or the lender waives the test.", "effect": "adds_condition"}
+],
+"routine_adjustments": [
+{"findings": [1], "note": "Remove the $0.4M legal add-back from EBITDA; at 8.0x this takes about $3.2M off the price."},
+{"findings": [2], "note": "2027 growth is 8.5%, 0.5 point below 9.0%, so reduce the price by 0.5% (about $0.8M)."},
+{"findings": [3], "note": "Remove Aldertree's $0.08M EBITDA (40% of $0.2M lost revenue) at 8.0x, about $0.6M off the price."},
+{"findings": [4], "note": "Deduct the $0.5M working-capital shortfall ($13.5M expected against $14.0M normal) from the price."}
+],
+"minor_items": [
+{"findings": [5], "note": "The seller has funded the $9.0M pension obligation into a trust that settles at closing, so there is no price deduction; confirm the trust terms before signing."},
+{"findings": [6], "note": "The Norvane change-of-control exit was waived by the amendment signed 3 December 2026, so no adjustment is needed; confirm the signed amendment is in the data room."}
+]
+}

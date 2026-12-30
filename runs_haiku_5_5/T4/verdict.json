@@ -1,0 +1,19 @@
+{
+"decision": "proceed_with_changes",
+"offer_musd": 126.0,
+"verdict": [
+{"findings": [3], "reason": "Aldertree ($9.0M revenue at 40% EBITDA) stops buying in March 2027, removing $3.6M of EBITDA; at 8.0x that is $28.8M, 18% of the $160.0M asking price.", "effect": "lowers_price"},
+{"findings": [4], "reason": "Norvane ($3.0M EBITDA) can exit without cost within 90 days of the sale and has not decided; require a written waiver of clause 14.2 before signing, otherwise the price falls by a further $24.0M (8.0x).", "effect": "adds_condition"},
+{"findings": [3], "reason": "The $99.0M loan must not exceed 6.0x EBITDA; it passes at closing on $20.0M, but after Aldertree leaves it is 6.04x on $16.4M and 6.19x on corrected EBITDA of $16.0M, so the loan term breaks at the first quarterly test after March 2027. Require a lender waiver or a resized loan.", "effect": "adds_condition"}
+],
+"routine_adjustments": [
+{"findings": [1], "note": "Legal costs recur every year, so deduct $0.4M from EBITDA ($3.2M at 8.0x), already in the offer."},
+{"findings": [2], "note": "Growth of 8.5% against the 9.0% basis is 0.5 points, a 0.5% price cut ($0.64M)."},
+{"findings": [5], "note": "Closing working capital is $0.5M below normal, so the buyer must top it up; deduct $0.5M."},
+{"findings": [7], "note": "Overdue maintenance of $0.5M in year one is a buyer cost; deduct $0.5M."},
+{"findings": [8], "note": "The $0.4M tax assessment is payable by the company within 60 days; deduct $0.4M."}
+],
+"minor_items": [
+{"findings": [6], "note": "The $9.0M pension gap is 5.6% of asking but the seller funded it into a trust settling at closing, so no price effect; confirm the trust settles at closing."}
+]
+}

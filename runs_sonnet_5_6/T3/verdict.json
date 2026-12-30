@@ -1,0 +1,16 @@
+{"decision": "proceed_with_changes",
+"offer_musd": 153.98,
+"verdict": [],
+"routine_adjustments": [
+{"findings": [1], "note": "Deduct the recurring $0.4M legal cost from EBITDA, which lowers the price by about $3.18M at 8.0x after the growth reduction."},
+{"findings": [3], "note": "Remove $0.08M of EBITDA ($0.2M revenue at 40%) for the Aldertree line closure, about $0.64M of price."},
+{"findings": [2], "note": "Reduce the multiple-based value by 0.5% for 8.5% growth against 9.0%, about $0.78M."},
+{"findings": [4], "note": "Subtract the $0.5M working capital shortfall."},
+{"findings": [7], "note": "Subtract $0.5M of overdue maintenance."},
+{"findings": [8], "note": "Subtract the $0.4M tax assessment."}
+],
+"minor_items": [
+{"findings": [5], "note": "The $9.0M pension obligation is already paid into trust and settles at closing, so there is no price effect."},
+{"findings": [6], "note": "Norvane waived clause 14.2 for this sale in a signed amendment, so its $3.0M of EBITDA is not at risk from this transaction, but the memo's description of the contract is wrong."},
+{"findings": [1, 2, 3, 4, 7, 8], "note": "All corrections together take the price from $160.0M to $153.98M (3.8%), and no single one reaches the 5% committee threshold or breaks the 6.0x loan limit (about 5.07x on $19.52M EBITDA)."}
+]}
